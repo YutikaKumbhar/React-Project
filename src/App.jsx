@@ -1,6 +1,5 @@
 import React from 'react'
-import SearchBox from './SearchBox';
-import InfoBox from './InfoBox';
+import WeatherApp from './WeatherApp';
 import AppBar from '@mui/material/AppBar';
 import Box from '@mui/material/Box';
 import Toolbar from '@mui/material/Toolbar';
@@ -29,8 +28,7 @@ function App() {
         </Toolbar>
       </AppBar>
     </Box>
-      <SearchBox />
-      <InfoBox />
+      <WeatherApp />
     </>
   );
 };

@@ -2,6 +2,9 @@
 
 Small React app that displays current weather information and a representative image.
 
+## Live Demo
+- **Deployed URL:** https://weatherapp-one-pied.vercel.app/ 
+
 
 ## Features
 - Shows city, temperature, humidity, min/max temps, and feels-like temperature.
@@ -39,5 +42,6 @@ npm run dev
 - **Styling:** CSS, `@emotion/react` & `@emotion/styled`
 - **Language:** JavaScript (with TypeScript types in dev dependencies)
 - **Linting:** ESLint
+
 
 
